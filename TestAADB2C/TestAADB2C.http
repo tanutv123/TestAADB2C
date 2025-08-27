@@ -1,0 +1,6 @@
+@TestAADB2C_HostAddress = http://localhost:5207
+
+GET {{TestAADB2C_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
